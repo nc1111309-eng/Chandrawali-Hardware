@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nc1111309-eng.github.io/Chandrawali-Hardware/sitemap.xml
